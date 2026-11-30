@@ -2,7 +2,7 @@
 
 Orientación y seguimiento del curso.
 
-- **Docente:** Pendiente
+- **Docente:** Sergio Laguna Olmo
 - **Curso:** 2.º SMR (2026/2027)
 
 ## Comandos

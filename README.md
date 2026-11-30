@@ -28,4 +28,4 @@ Repositorio de **2.º SMR** con apuntes, prácticas y actividades de los módulo
 - Juan Antonio Gómez
 - Raúl Martínez
 - Pilar Perelló
-- Sergio Laguna
+- Sergio Laguna Olmo
