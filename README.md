@@ -3,7 +3,9 @@
 Repositorio de **2.º SMR** con apuntes, prácticas y actividades de los módulos.
 
 *Curso 2026/2027*
+
 <img width="252" height="200" alt="imagen" src="https://github.com/user-attachments/assets/6c21485e-7316-41eb-b34e-0ede26101dab" />
+
 
 > Repositorio de clase.
 
