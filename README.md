@@ -32,3 +32,7 @@ Repositorio de **2.º SMR** con apuntes, prácticas y actividades de los módulo
 - Raúl Martínez
 - Pilar Perelló
 - Sergio Laguna Olmo
+
+### Foto del centro
+
+![Foto del instituto](foto-centro.webp)
